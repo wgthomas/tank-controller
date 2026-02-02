@@ -1,0 +1,4 @@
+pyserial>=3.5
+pynput>=1.7
+pygame>=2.5
+opencv-python>=4.8
